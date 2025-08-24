@@ -1,0 +1,23 @@
+```python
+import random
+
+words = ['apple', 'banana', 'orange', 'grape', 'watermelon']
+random_word = random.choice(words)
+print(random_word)
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random_number = random.choice(numbers)
+print(random_number)
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+random_color = random.choice(colors)
+print(random_color)
+
+operations = ['addition', 'subtraction', 'multiplication']
+random_operation = random.choice(operations)
+print(random_operation)
+
+animals = ['dog', 'cat', 'rabbit', 'turtle']
+random_animal = random.choice(animals)
+print(random_animal)
+```
